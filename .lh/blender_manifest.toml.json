@@ -3,7 +3,7 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 2,
+            "activePatchIndex": 4,
             "patches": [
                 {
                     "date": 1795873021976,
@@ -16,6 +16,14 @@
                 {
                     "date": 1795879622443,
                     "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,13 +3,13 @@\n id = \"n_pop\"\r\n version = \"1.0.0\"\r\n name = \"N-Pop\"\r\n tagline = \"Quick-access popup for your favorite N-panel tabs\"\r\n-maintainer = \"lesergei3d <lesergei3d@gmail.com>\"\r\n+maintainer = \"lesergei <lesergei3d@gmail.com>\"\r\n type = \"add-on\"\r\n tags = [\"User Interface\", \"3D View\"]\r\n \r\n blender_version_min = \"5.0.0\"\r\n \r\n license = [\r\n   \"SPDX:GPL-3.0-or-later\",\r\n\\ No newline at end of file\n-]\n+]\r\n"
+                },
+                {
+                    "date": 1795882085344,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,10 +6,12 @@\n tagline = \"Quick-access popup for your favorite N-panel tabs\"\r\n maintainer = \"lesergei <lesergei3d@gmail.com>\"\r\n type = \"add-on\"\r\n tags = [\"User Interface\", \"3D View\"]\r\n+website = \"https://github.com/lesergei/N-Pop\"\r\n+support = \"https://github.com/lesergei/N-Pop/issues\"\r\n \r\n blender_version_min = \"5.0.0\"\r\n \r\n license = [\r\n\\ No newline at end of file\n   \"SPDX:GPL-3.0-or-later\",\r\n-]\n+]\r\n"
+                },
+                {
+                    "date": 1795882140767,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,5 +13,14 @@\n blender_version_min = \"5.0.0\"\r\n \r\n license = [\r\n   \"SPDX:GPL-3.0-or-later\",\r\n+]\r\n+\r\n+[build]\r\n+paths_exclude_pattern = [\r\n+  \"__pycache__/\",\r\n+  \"/.git/\",\r\n+  \"/*.zip\",\r\n+  \"/.vscode/\",\r\n+  \"/.gitignore\",\r\n ]\n\\ No newline at end of file\n"
                 }
             ],
             "date": 1795873021976,

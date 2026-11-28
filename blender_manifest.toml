@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "n_pop"
+version = "1.0.0"
+name = "N-Pop"
+tagline = "Quick-access popup for your favorite N-panel tabs"
+maintainer = "lesergei <lesergei3d@gmail.com>"
+type = "add-on"
+tags = ["User Interface", "3D View"]
+
+blender_version_min = "5.0.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]

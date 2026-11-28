@@ -1,0 +1,18 @@
+{
+    "sourceFile": "README.md",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1795878986407,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1795878986407,
+            "name": "Commit-0",
+            "content": "N-Pop\r\n\r\nQuick-access popup for your favorite sidebar (N-panel) tabs in Blender.\r\n\r\nIf you have many add-ons, the sidebar tab strip gets crowded. N-Pop lets you pin the tabs you use most and jump to them with one key press and one click.\r\n\r\nFeatures\r\nPopup on a key (F5 by default): shows only your favorite tabs.\r\nOne click to open a tab: switches the sidebar to that tab, and opens the sidebar if it was closed.\r\nAdapts to the current editor: the popup lists the tabs of the editor under the mouse, and favorites are stored separately for each editor. The editor name is shown at the top of the popup.\r\nAutomatic tab detection: the list of tabs is read live. If an add-on is disabled or removed, its tab disappears from the list; its favorite is kept and comes back when the add-on is enabled again.\r\nTab icons: if an add-on gives its tab an icon, it is shown next to the favorite.\r\nSorting: by order of addition (oldest first) or alphabetically.\r\nSupported editors\r\n\r\n3D Viewport (including Texture Paint and other modes), Image Editor (including UV Editing), Node Editor, Video Sequencer, Movie Clip Editor, Graph Editor and Dope Sheet.\r\n\r\nUsage\r\nHover the editor you are working in and press F5.\r\nOpen Manage favorites and click the tabs you want to pin (star filled = favorite).\r\nFrom now on, F5 shows your favorites. Click one to display it in the sidebar.\r\nClick outside the popup (or press Esc) to close it.\r\nPreferences\r\nPopup shortcut: click the field and press the new key (Shift, Ctrl and Alt combinations are supported).\r\nA Preferences button at the bottom of the popup opens the add-on preferences directly.\r\n\r\nFavorites are saved in the Blender preferences. If auto-save of preferences is disabled, remember to save them.\r\n\r\nRequirements\r\n\r\nBlender 5.0 or newer.\r\n\r\nPermissions\r\n\r\nNone. N-Pop does not access the network, the file system or the clipboard.\r\n\r\nLicense\r\n\r\nGPL-3.0-or-later"
+        }
+    ]
+}

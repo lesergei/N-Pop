@@ -326,6 +326,7 @@ class NPOP_PT_popup(Panel):
         favorites = [f.name for f in prefs.favorites if f.space_type == space_type]
         fav_set = set(favorites)
 
+        layout.label(text="N-Pop")
         layout.label(text=SUPPORTED_SPACES[space_type])
 
         # Sorting

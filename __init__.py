@@ -198,7 +198,7 @@ class NPOP_Preferences(AddonPreferences):
             for kmi in km.keymap_items:
                 if kmi.idname == NPOP_OT_open_popup.bl_idname:
                     row = layout.row()
-                    row.label(text="Popup shortcut")
+                    row.label(text="Popup shortcut. Shift/Ctrl/Alt are supported.")
                     row.prop(kmi, "type", text="", full_event=True)
 
 

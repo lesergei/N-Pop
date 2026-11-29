@@ -160,6 +160,8 @@ def _apply_category_later(area_pointer, category):
                 return None
             except AttributeError:
                 region.tag_redraw()
+            except TypeError:
+                return None  # tab not available in the current context
         state["tries"] += 1
         return 0.05 if state["tries"] < 20 else None
 
@@ -252,6 +254,11 @@ class NPOP_OT_show_category(Operator):
             region.active_panel_category = self.category
             region.tag_redraw()
             area.tag_redraw()
+        except TypeError:
+            # The tab exists but is not shown in the current context
+            # (e.g. it needs a mesh object, or another mode).
+            self.report({'WARNING'}, f"Tab '{self.category}' is not available in the current context")
+            return {'CANCELLED'}
         except AttributeError:
             # Sidebar was just opened and not drawn yet: retry shortly.
             region.tag_redraw()

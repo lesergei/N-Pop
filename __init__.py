@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-# N-Pop: quick-access popup for the sidebar (N-panel) tabs of the current editor.
+# n-POP: quick-access popup for the sidebar (N-panel) tabs of the current editor.
 #
 # - Configurable key (F5 by default) opens a popup with your favorite tabs.
 # - It adapts to the editor under the mouse (3D Viewport, Image/UV Editor, Node Editor...).
@@ -17,7 +17,7 @@ from bpy.props import (
 from bpy.types import AddonPreferences, Operator, Panel, PropertyGroup
 
 
-# Editors with a sidebar that N-Pop supports: space type -> display name
+# Editors with a sidebar that n-POP supports: space type -> display name
 SUPPORTED_SPACES = {
     'VIEW_3D': "3D Viewport",
     'IMAGE_EDITOR': "Image Editor",
@@ -210,8 +210,8 @@ class NPOP_Preferences(AddonPreferences):
 
 class NPOP_OT_open_popup(Operator):
     bl_idname = "npop.open_popup"
-    bl_label = "N-Pop"
-    bl_description = "Open the N-Pop favorites popup"
+    bl_label = "n-POP"
+    bl_description = "Open the n-POP favorites popup"
 
     @classmethod
     def poll(cls, context):
@@ -271,7 +271,7 @@ class NPOP_OT_show_category(Operator):
 class NPOP_OT_toggle_favorite(Operator):
     bl_idname = "npop.toggle_favorite"
     bl_label = "Favorite"
-    bl_description = "Add or remove this tab from the N-Pop popup"
+    bl_description = "Add or remove this tab from the n-POP popup"
     bl_options = {'INTERNAL'}
 
     category: StringProperty()
@@ -295,8 +295,8 @@ class NPOP_OT_toggle_favorite(Operator):
 
 class NPOP_OT_open_prefs(Operator):
     bl_idname = "npop.open_prefs"
-    bl_label = "N-Pop Preferences"
-    bl_description = "Open the N-Pop preferences"
+    bl_label = "n-POP Preferences"
+    bl_description = "Open the n-POP preferences"
     bl_options = {'INTERNAL'}
 
     def execute(self, context):
@@ -310,7 +310,7 @@ class NPOP_OT_open_prefs(Operator):
 
 class NPOP_PT_popup(Panel):
     bl_idname = "NPOP_PT_popup"
-    bl_label = "N-Pop"
+    bl_label = "n-POP"
     bl_space_type = 'TOPBAR'
     bl_region_type = 'HEADER'
 
@@ -326,7 +326,7 @@ class NPOP_PT_popup(Panel):
         favorites = [f.name for f in prefs.favorites if f.space_type == space_type]
         fav_set = set(favorites)
 
-        layout.label(text="N-Pop")
+        layout.label(text="n-POP")
         layout.label(text=SUPPORTED_SPACES[space_type])
 
         # Sorting

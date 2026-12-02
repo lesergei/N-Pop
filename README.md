@@ -1,8 +1,8 @@
-# n-POP
+# n-pop
 
 Quick-access popup for your favorite sidebar (N-panel) tabs in Blender.
 
-If you have many add-ons, the sidebar tab strip gets crowded. n-POP lets you pin the tabs you use most and jump to them with one key press and one click.
+If you have many add-ons, the sidebar tab strip gets crowded. n-pop lets you pin the tabs you use most and jump to them with one key press and one click.
 
 ## Features
 
@@ -37,7 +37,7 @@ Blender 5.0 or newer.
 
 ## Permissions
 
-None. n-POP does not access the network, the file system or the clipboard.
+None. n-pop does not access the network, the file system or the clipboard.
 
 ## License
 
